@@ -405,7 +405,7 @@ net estop-reset   iocontrol.0.user-request-enable => estop-latch.0.reset
 # External safety relay input
 # estop-ext is already connected above to input-15-not.
 # Typical PNOZ logic: OK = 24V/TRUE, fault-in expects TRUE = fault.
-net estop-ext     => estop-latch.0.fault-in
+#net estop-ext     => estop-latch.0.fault-in
 
 # FAKE für Test (kein Hardware E-Stop angeschlossen)
 setp estop-latch.0.fault-in FALSE
