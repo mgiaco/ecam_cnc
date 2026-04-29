@@ -407,6 +407,9 @@ net estop-reset   iocontrol.0.user-request-enable => estop-latch.0.reset
 # Typical PNOZ logic: OK = 24V/TRUE, fault-in expects TRUE = fault.
 net estop-ext     => estop-latch.0.fault-in
 
+# FAKE für Test (kein Hardware E-Stop angeschlossen)
+setp estop-latch.0.fault-in FALSE
+
 # Latch output enables LinuxCNC
 net estop-loopout estop-latch.0.ok-out => iocontrol.0.emc-enable-in
 
