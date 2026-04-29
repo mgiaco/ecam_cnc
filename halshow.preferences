@@ -1,12 +1,45 @@
 # Halshow settings
 # This file is generated automatically.
-wm geometry . 700x475+290+122
-placeFrames 0.3
-set ::ratio 0.3
+wm geometry . 700x475+456+98
+placeFrames 0.6293604651162791
+set ::ratio 0.6293604651162791
 set ::old_w_leftf 160
 set ::watchlist {
+    pin+hm2_7i76e.0.0.debug
+    pin+hm2_7i76e.0.7i76.0.0.input-00
+    pin+hm2_7i76e.0.7i76.0.0.input-01
+    pin+hm2_7i76e.0.7i76.0.0.input-02
+    pin+hm2_7i76e.0.7i76.0.0.input-03
+    pin+hm2_7i76e.0.7i76.0.0.input-04
+    pin+hm2_7i76e.0.7i76.0.0.input-05
+    pin+hm2_7i76e.0.7i76.0.0.input-06
+    pin+hm2_7i76e.0.7i76.0.0.input-07
+    pin+hm2_7i76e.0.7i76.0.0.input-08
+    pin+hm2_7i76e.0.7i76.0.0.input-09
+    pin+hm2_7i76e.0.7i76.0.0.input-10
+    pin+hm2_7i76e.0.7i76.0.0.input-11
+    pin+hm2_7i76e.0.7i76.0.0.input-12
+    pin+hm2_7i76e.0.7i76.0.0.input-13
+    pin+hm2_7i76e.0.7i76.0.0.input-14
+    pin+hm2_7i76e.0.7i76.0.0.input-15
+    pin+hm2_7i76e.0.7i76.0.0.input-16
+    pin+hm2_7i76e.0.7i76.0.0.input-17
+    pin+hm2_7i76e.0.7i76.0.0.input-18
+    pin+hm2_7i76e.0.7i76.0.0.input-19
+    pin+hm2_7i76e.0.7i76.0.0.input-20
+    pin+hm2_7i76e.0.7i76.0.0.input-21
+    pin+hm2_7i76e.0.7i76.0.0.input-22
+    pin+hm2_7i76e.0.7i76.0.0.input-23
+    pin+hm2_7i76e.0.7i76.0.0.input-24
+    pin+hm2_7i76e.0.7i76.0.0.input-25
+    pin+hm2_7i76e.0.7i76.0.0.input-26
+    pin+hm2_7i76e.0.7i76.0.0.input-27
+    pin+hm2_7i76e.0.7i76.0.0.input-28
+    pin+hm2_7i76e.0.7i76.0.0.input-29
+    pin+hm2_7i76e.0.7i76.0.0.input-30
+    pin+hm2_7i76e.0.7i76.0.0.input-31
 }
-set ::workmode showhal
+set ::workmode watchhal
 set ::watchInterval 100
 set ::col1_width 100
 set ::ffmts 
