@@ -9,6 +9,7 @@ loadrt hostmot2
 loadrt hm2_eth board_ip="10.10.10.10" config="num_encoders=0 num_pwmgens=0 num_stepgens=4 sserial_port_0=0xxxxxxx" 
 setp    hm2_7i76e.0.watchdog.timeout_ns 5000000
 loadrt pid names=pid.x,pid.y,pid.z,pid.s
+loadrt estop_latch count=1
 
 addf hm2_7i76e.0.read          servo-thread
 addf motion-command-handler   servo-thread
@@ -20,6 +21,7 @@ addf pid.s.do-pid-calcs       servo-thread
 addf hm2_7i76e.0.write         servo-thread
 setp hm2_7i76e.0.dpll.01.timer-us -50
 setp hm2_7i76e.0.stepgen.timer-number 1
+addf estop-latch.0 servo-thread
 
 # external output signals
 
@@ -67,7 +69,7 @@ net spindle-at-speed     <=  hm2_7i76e.0.7i76.0.0.input-09
 net probe-in     <=  hm2_7i76e.0.7i76.0.0.input-10
 
 # --- ESTOP-EXT ---
-net estop-ext     <=  hm2_7i76e.0.7i76.0.0.input-15
+net estop-ext     <=  hm2_7i76e.0.7i76.0.0.input-15-not
 
 # --- MIN-X ---
 net min-x     <=  hm2_7i76e.0.7i76.0.0.input-16
@@ -391,10 +393,22 @@ net dout-00     <=  motion.digital-out-00
 net dout-01     <=  motion.digital-out-01
 net dout-02     <=  motion.digital-out-02
 net dout-03     <=  motion.digital-out-03
-#  ---estop signals---
 
-net estop-out     <=  iocontrol.0.user-enable-out
-net estop-ext     =>  iocontrol.0.emc-enable-in
+#  ---estop signals with latch---
+
+# GUI E-Stop / Machine-On request
+net estop-loopin  iocontrol.0.user-enable-out => estop-latch.0.ok-in
+
+# Reset from GUI when enabling machine again
+net estop-reset   iocontrol.0.user-request-enable => estop-latch.0.reset
+
+# External safety relay input
+# estop-ext is already connected above to input-15-not.
+# Typical PNOZ logic: OK = 24V/TRUE, fault-in expects TRUE = fault.
+net estop-ext     => estop-latch.0.fault-in
+
+# Latch output enables LinuxCNC
+net estop-loopout estop-latch.0.ok-out => iocontrol.0.emc-enable-in
 
 #  ---manual tool change signals---
 
