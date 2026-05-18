@@ -316,7 +316,7 @@ setp   hm2_7i76e.0.7i76.0.0.spinout-scalemax  [SPINDLE_0]OUTPUT_SCALE
 
 net spindle-output      => hm2_7i76e.0.7i76.0.0.spinout
 net spindle-enable      => hm2_7i76e.0.7i76.0.0.spinena
-net spindle-ccw         => hm2_7i76e.0.7i76.0.0.spindir
+net spindle-dir         => hm2_7i76e.0.7i76.0.0.spindir
 
 # ---setup spindle control signals---
 
@@ -327,6 +327,7 @@ net spindle-vel-cmd-rpm-abs    <=  spindle.0.speed-out-abs
 net spindle-enable             <=  spindle.0.on
 net spindle-cw                 <=  spindle.0.forward
 net spindle-ccw                <=  spindle.0.reverse
+net spindle-dir                <=  spindle.0.reverse
 net spindle-brake              <=  spindle.0.brake
 net spindle-revs               =>  spindle.0.revs
 net spindle-at-speed           =>  spindle.0.at-speed
@@ -419,4 +420,3 @@ net tool-number            =>  hal_manualtoolchange.number
 
 #  ---ignore tool prepare requests---
 net tool-prepare-loopback   iocontrol.0.tool-prepare      =>  iocontrol.0.tool-prepared
-
