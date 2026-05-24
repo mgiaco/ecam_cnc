@@ -64,7 +64,7 @@ net spindle-manual-ccw     <=  hm2_7i76e.0.7i76.0.0.input-07
 net spindle-manual-stop     <=  hm2_7i76e.0.7i76.0.0.input-08
 
 # --- SPINDLE-AT-SPEED ---
-net spindle-at-speed     <=  hm2_7i76e.0.7i76.0.0.input-09
+#net spindle-at-speed     <=  hm2_7i76e.0.7i76.0.0.input-09
 
 # --- PROBE-IN ---
 net probe-in     <=  hm2_7i76e.0.7i76.0.0.input-10
@@ -97,7 +97,7 @@ net min-z     <=  hm2_7i76e.0.7i76.0.0.input-22
 net max-z     <=  hm2_7i76e.0.7i76.0.0.input-23
 
 # --- HOME-Z ---
-net home-z     <=  hm2_7i76e.0.7i76.0.0.input-24
+net home-z     <=  hm2_7i76e.0.7i76.0.0.input-24-not
 
 # --- MIN-A ---
 net min-a     <=  hm2_7i76e.0.7i76.0.0.input-25
@@ -320,6 +320,8 @@ net spindle-ccw         => hm2_7i76e.0.7i76.0.0.spindir
 
 # ---setup spindle control signals---
 
+
+
 net spindle-vel-cmd-rps        <=  spindle.0.speed-out-rps
 net spindle-vel-cmd-rps-abs    <=  spindle.0.speed-out-rps-abs
 net spindle-vel-cmd-rpm        <=  spindle.0.speed-out
@@ -329,9 +331,14 @@ net spindle-cw                 <=  spindle.0.forward
 net spindle-ccw                <=  spindle.0.reverse
 net spindle-brake              <=  spindle.0.brake
 net spindle-revs               =>  spindle.0.revs
-net spindle-at-speed           =>  spindle.0.at-speed
+#net spindle-at-speed           =>  spindle.0.at-speed
+
+net spindle-is-at-speed => spindle.0.at-speed
+sets spindle-is-at-speed true
+
 net spindle-vel-fb-rps         =>  spindle.0.speed-in
 net spindle-index-enable      <=>  spindle.0.index-enable
+
 
 
 #******************************

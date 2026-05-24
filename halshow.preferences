@@ -1,12 +1,111 @@
 # Halshow settings
 # This file is generated automatically.
-wm geometry . 700x475+290+122
-placeFrames 0.3
-set ::ratio 0.3
+wm geometry . 1600x1082+0+31
+placeFrames 0.5770348837209303
+set ::ratio 0.5770348837209303
 set ::old_w_leftf 160
 set ::watchlist {
+    pin+hm2_7i76e.0.7i76.0.0.input-00
+    pin+hm2_7i76e.0.7i76.0.0.input-00-not
+    pin+hm2_7i76e.0.7i76.0.0.input-01
+    pin+hm2_7i76e.0.7i76.0.0.input-01-not
+    pin+hm2_7i76e.0.7i76.0.0.input-02
+    pin+hm2_7i76e.0.7i76.0.0.input-02-not
+    pin+hm2_7i76e.0.7i76.0.0.input-03
+    pin+hm2_7i76e.0.7i76.0.0.input-03-not
+    pin+hm2_7i76e.0.7i76.0.0.input-04
+    pin+hm2_7i76e.0.7i76.0.0.input-04-not
+    pin+hm2_7i76e.0.7i76.0.0.input-05
+    pin+hm2_7i76e.0.7i76.0.0.input-05-not
+    pin+hm2_7i76e.0.7i76.0.0.input-06
+    pin+hm2_7i76e.0.7i76.0.0.input-06-not
+    pin+hm2_7i76e.0.7i76.0.0.input-07
+    pin+hm2_7i76e.0.7i76.0.0.input-07-not
+    pin+hm2_7i76e.0.7i76.0.0.input-08
+    pin+hm2_7i76e.0.7i76.0.0.input-08-not
+    pin+hm2_7i76e.0.7i76.0.0.input-09
+    pin+hm2_7i76e.0.7i76.0.0.input-09-not
+    pin+hm2_7i76e.0.7i76.0.0.input-10
+    pin+hm2_7i76e.0.7i76.0.0.input-10-not
+    pin+hm2_7i76e.0.7i76.0.0.input-11
+    pin+hm2_7i76e.0.7i76.0.0.input-11-not
+    pin+hm2_7i76e.0.7i76.0.0.input-12
+    pin+hm2_7i76e.0.7i76.0.0.input-12-not
+    pin+hm2_7i76e.0.7i76.0.0.input-13
+    pin+hm2_7i76e.0.7i76.0.0.input-13-not
+    pin+hm2_7i76e.0.7i76.0.0.input-14
+    pin+hm2_7i76e.0.7i76.0.0.input-14-not
+    pin+hm2_7i76e.0.7i76.0.0.input-15
+    pin+hm2_7i76e.0.7i76.0.0.input-15-not
+    pin+hm2_7i76e.0.7i76.0.0.input-16
+    pin+hm2_7i76e.0.7i76.0.0.input-16-not
+    pin+hm2_7i76e.0.7i76.0.0.input-17
+    pin+hm2_7i76e.0.7i76.0.0.input-17-not
+    pin+hm2_7i76e.0.7i76.0.0.input-18
+    pin+hm2_7i76e.0.7i76.0.0.input-18-not
+    pin+hm2_7i76e.0.7i76.0.0.input-19
+    pin+hm2_7i76e.0.7i76.0.0.input-19-not
+    pin+hm2_7i76e.0.7i76.0.0.input-20
+    pin+hm2_7i76e.0.7i76.0.0.input-20-not
+    pin+hm2_7i76e.0.7i76.0.0.input-21
+    pin+hm2_7i76e.0.7i76.0.0.input-21-not
+    pin+hm2_7i76e.0.7i76.0.0.input-22
+    pin+hm2_7i76e.0.7i76.0.0.input-22-not
+    pin+hm2_7i76e.0.7i76.0.0.input-23
+    pin+hm2_7i76e.0.7i76.0.0.input-23-not
+    pin+hm2_7i76e.0.7i76.0.0.input-24
+    pin+hm2_7i76e.0.7i76.0.0.input-24-not
+    pin+hm2_7i76e.0.7i76.0.0.input-25
+    pin+hm2_7i76e.0.7i76.0.0.input-25-not
+    pin+hm2_7i76e.0.7i76.0.0.input-26
+    pin+hm2_7i76e.0.7i76.0.0.input-26-not
+    pin+hm2_7i76e.0.7i76.0.0.input-27
+    pin+hm2_7i76e.0.7i76.0.0.input-27-not
+    pin+hm2_7i76e.0.7i76.0.0.input-28
+    pin+hm2_7i76e.0.7i76.0.0.input-28-not
+    pin+hm2_7i76e.0.7i76.0.0.input-29
+    pin+hm2_7i76e.0.7i76.0.0.input-29-not
+    pin+hm2_7i76e.0.7i76.0.0.input-30
+    pin+hm2_7i76e.0.7i76.0.0.input-30-not
+    pin+hm2_7i76e.0.7i76.0.0.input-31
+    pin+hm2_7i76e.0.7i76.0.0.input-31-not
+    pin+hm2_7i76e.0.7i76.0.0.output-00
+    pin+hm2_7i76e.0.7i76.0.0.output-01
+    pin+hm2_7i76e.0.7i76.0.0.output-02
+    pin+hm2_7i76e.0.7i76.0.0.output-03
+    pin+hm2_7i76e.0.7i76.0.0.output-04
+    pin+hm2_7i76e.0.7i76.0.0.output-05
+    pin+hm2_7i76e.0.7i76.0.0.output-06
+    pin+hm2_7i76e.0.7i76.0.0.output-07
+    pin+hm2_7i76e.0.7i76.0.0.output-08
+    pin+hm2_7i76e.0.7i76.0.0.output-09
+    pin+hm2_7i76e.0.7i76.0.0.output-10
+    pin+hm2_7i76e.0.7i76.0.0.output-11
+    pin+hm2_7i76e.0.7i76.0.0.output-12
+    pin+hm2_7i76e.0.7i76.0.0.output-13
+    pin+hm2_7i76e.0.7i76.0.0.output-14
+    pin+hm2_7i76e.0.7i76.0.0.output-15
+    pin+hm2_7i76e.0.7i76.0.0.spindir
+    pin+hm2_7i76e.0.7i76.0.0.spinena
+    pin+hm2_7i76e.0.7i76.0.0.spinout
+    sig+min-y
+    sig+min-x
+    sig+min-z
+    sig+max-x
+    sig+max-y
+    sig+max-z
+    sig+home-x
+    sig+home-y
+    sig+home-z
+    sig+spindle-brake
+    sig+spindle-cw
+    sig+spindle-enable
+    sig+spindle-ccw
+    sig+spindle-is-at-speed
+    sig+spindle-index-enable
+    sig+spindle-revs
 }
-set ::workmode showhal
+set ::workmode watchhal
 set ::watchInterval 100
 set ::col1_width 100
 set ::ffmts 
