@@ -318,10 +318,6 @@ net spindle-revs               =>  spindle.0.revs
 net spindle-is-at-speed => spindle.0.at-speed
 sets spindle-is-at-speed true
 
-net spindle-index-enable      <=>  spindle.0.index-enable
-
-
-
 #******************************
 # connect miscellaneous signals
 #******************************
