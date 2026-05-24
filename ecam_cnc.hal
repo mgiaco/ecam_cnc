@@ -66,7 +66,7 @@ net spindle-manual-stop     <=  hm2_7i76e.0.7i76.0.0.input-08
 #net spindle-at-speed     <=  hm2_7i76e.0.7i76.0.0.input-09
 
 # --- PROBE-IN ---
-net probe-in     <=  hm2_7i76e.0.7i76.0.0.input-10
+net probe-in     <=  hm2_7i76e.0.7i76.0.0.input-10-not
 
 # --- ESTOP-EXT ---
 net estop-ext     <=  hm2_7i76e.0.7i76.0.0.input-15-not

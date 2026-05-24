@@ -102,8 +102,8 @@ set ::watchlist {
     sig+spindle-enable
     sig+spindle-ccw
     sig+spindle-is-at-speed
-    sig+spindle-index-enable
     sig+spindle-revs
+    pin+motion.probe-input
 }
 set ::workmode watchhal
 set ::watchInterval 100
