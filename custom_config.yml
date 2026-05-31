@@ -8,7 +8,7 @@ data_plugins:
   tooltable:
     provider: qtpyvcp.plugins.tool_table:ToolTable
     kwargs:
-      columns: TZDR
+      columns: TZDIR 
 
   offsettable:
     provider: qtpyvcp.plugins.offset_table:OffsetTable
@@ -16,6 +16,7 @@ data_plugins:
       columns: "XYZR"
 
 settings:
+  {% include "user_tabs/tool_length_probe/tool_length_probe.yml" %}
 
   # VTK backplot view settings
 
